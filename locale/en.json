@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Flower Cross Layout",
+    "description": "A Chinese-language field layout calculator for Starry Valley flower breeding, opened from the left sidebar entry “鲜花杂交排阵”. Pick a built-in community recipe, target color, parent stock and plot size to get a grid, plant counts, effective checks, daily target-color yield and probability of at least one new plant, with notes on landing holes, slot contention and daily quality caps. Stock and the latest plan stay only in this browser; results are heuristic community-model estimates, not official guarantees. Disabling the plugin removes only its own page and sidebar entry."
+  }
+}
